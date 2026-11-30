@@ -19,7 +19,8 @@ class StrongNode:
         """Strong back-reference -- creates a reference cycle between
         self and child.
         """
-        raise NotImplementedError
+        child.parent = self
+        self.children.append(child)
 
 
 class WeakNode:
@@ -33,15 +34,18 @@ class WeakNode:
         """Dereferences _parent_ref; None if there is no parent, or
         if the parent has already been freed.
         """
-        raise NotImplementedError
+        if self._parent_ref is None:
+            return None
+        return self._parent_ref()
 
     def add_child(self, child: "WeakNode") -> None:
         """Weak back-reference -- no cycle between self and child."""
-        raise NotImplementedError
+        child._parent_ref = weakref.ref(self)
+        self.children.append(child)
 
 
 def watch(obj, name: str, log: List[str]) -> "weakref.finalize":
     """Registers a finalizer that appends name to log the moment obj
     is actually destroyed.
     """
-    raise NotImplementedError
+    return weakref.finalize(obj, log.append, name)

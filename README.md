@@ -116,7 +116,7 @@ the tracker below: see [GENAI_AGENTIC_ROADMAP.md](GENAI_AGENTIC_ROADMAP.md).
 | 2026-11-21 | [Fenwick tree vs naive prefix-sum structures, measured by exact operation counts](2026-11-21/problem.md) | `dsa` | done |
 | 2026-11-23 | [Idempotency-key charge semantics, measured against naive retry duplication](2026-11-23/problem.md) | `system-design` | done |
 | 2026-11-24 | [Path traversal (zip-slip) defense, measured against an attack-string corpus](2026-11-24/problem.md) | `security` | done |
-| 2026-11-30 | [Reference cycles, weak references, and garbage collection, measured with weakref.finalize](2026-11-30/problem.md) | `python` | in-progress |
+| 2026-11-30 | [Reference cycles, weak references, and garbage collection, measured with weakref.finalize](2026-11-30/problem.md) | `python` | done |
 
 Update this table on the same day a problem is solved. `Status` is one of: `done`, `in-progress`, `skipped (reason)`.
 
