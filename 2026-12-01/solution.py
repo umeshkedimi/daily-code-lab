@@ -30,9 +30,15 @@ def naive_lookup_user(conn: sqlite3.Connection, username: str) -> List[Tuple]:
     """f-string interpolated -- the pattern most tutorials show
     without ever demonstrating what it costs.
     """
-    raise NotImplementedError
+    cursor = conn.execute(
+        f"SELECT id, username, secret, is_admin FROM users WHERE username = '{username}'"
+    )
+    return cursor.fetchall()
 
 
 def safe_lookup_user(conn: sqlite3.Connection, username: str) -> List[Tuple]:
     """Parameterized via ? placeholders and binding."""
-    raise NotImplementedError
+    cursor = conn.execute(
+        "SELECT id, username, secret, is_admin FROM users WHERE username = ?", (username,)
+    )
+    return cursor.fetchall()
