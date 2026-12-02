@@ -16,10 +16,10 @@ they are not checked off on that basis alone.
 - [x] Context compression / overflow prevention — [2026-10-24](2026-10-24/problem.md)
 - [ ] Dynamic context assembly
 - [x] Token allocation strategies across competing context needs — [2026-11-18](2026-11-18/problem.md)
-- [ ] System prompt architecture
+- [x] System prompt architecture — [2026-12-02](2026-12-02/problem.md)
 - [ ] Pre-flight routing (deciding what goes in context before the call is made)
 
-Touched by: [2026-09-17 (2nd)](2026-09-17b/problem.md) (rolling summarizer — overlaps compression), [2026-10-24](2026-10-24/problem.md) (truncation strategies, checked above), [2026-11-18](2026-11-18/problem.md) (allocation across competing pools, checked above).
+Touched by: [2026-09-17 (2nd)](2026-09-17b/problem.md) (rolling summarizer — overlaps compression), [2026-10-24](2026-10-24/problem.md) (truncation strategies, checked above), [2026-11-18](2026-11-18/problem.md) (allocation across competing pools, checked above), [2026-12-02](2026-12-02/problem.md) (block composition, checked above).
 
 ## Stage 2: Advanced RAG & Hybrid Search
 
